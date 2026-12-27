@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.env
+.streamlit/secrets.toml
+*.log
+.DS_Store
+Thumbs.db
+.pytest_cache/
+
+# Archived unused earlier training files (kept locally, excluded from deployment repo)
+train_models.py
+artifacts/
